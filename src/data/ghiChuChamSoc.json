@@ -1,0 +1,2417 @@
+[
+  {
+    "id": "GC001",
+    "khachHangId": "KH001",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-02-29T18:19:54",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo bộ sưu tập mới mùa Tết Ất Tỵ, KH đặt giữ bộ nhẫn vàng hoa mai cao cấp",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC002",
+    "khachHangId": "KH001",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-05-02T14:44:16",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin giới thiệu bộ nhẫn kim cương mới GIA certified, KH muốn xem catalog chi tiết để cân nhắc",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC003",
+    "khachHangId": "KH001",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-10-22T14:39:01",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo gửi ảnh bộ sưu tập Tết Ất Tỵ, KH thích mẫu nhẫn vàng hoa mai 5 cánh độc quyền",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-11-02",
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC004",
+    "khachHangId": "KH001",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-11-02T10:00:07",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau mua bộ trang sức phỉ thúy type A, KH hài lòng và giới thiệu thêm 1 người bạn",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care"
+    ]
+  },
+  {
+    "id": "GC005",
+    "khachHangId": "KH001",
+    "nhanVienId": "NV006",
+    "thoiGian": "2025-05-28T06:44:58",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt trình bày bộ sưu tập kim cương GIA mới, KH đặt cọc viên 1.2 carat D-VS1",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "hoi-tham",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC006",
+    "khachHangId": "KH002",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-07-12T22:22:06",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin giới thiệu bộ nhẫn kim cương mới GIA certified, KH muốn xem catalog chi tiết để cân nhắc",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-08-07",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC007",
+    "khachHangId": "KH002",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-05-22T00:58:48",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt trao đổi về bảo hành trang sức, giải thích rõ chính sách và KH hoàn toàn thỏa mãn",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC008",
+    "khachHangId": "KH002",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-07-17T01:37:59",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo bộ sưu tập mới mùa Tết Ất Tỵ, KH đặt giữ bộ nhẫn vàng hoa mai cao cấp",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-07-26",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC009",
+    "khachHangId": "KH002",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-04-12T20:13:28",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tư vấn đá phong thủy hợp tuổi Giáp Tý, KH chọn vòng thạch anh xanh lá 8ly tự nhiên",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC010",
+    "khachHangId": "KH002",
+    "nhanVienId": "NV006",
+    "thoiGian": "2025-03-22T00:55:07",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin nhắc lịch bảo dưỡng nhẫn vàng định kỳ, KH xác nhận sẽ đến vào thứ Sáu tuần này",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-03-31",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC011",
+    "khachHangId": "KH003",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-11-17T14:58:35",
+    "loai": "goi-dien",
+    "noiDung": "Gọi xác nhận đơn hàng chuỗi kim cương sẽ giao đúng ngày kỷ niệm theo yêu cầu, KH rất hài lòng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC012",
+    "khachHangId": "KH003",
+    "nhanVienId": "NV002",
+    "thoiGian": "2026-01-05T09:39:34",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tư vấn đá phong thủy hợp tuổi Giáp Tý, KH chọn vòng thạch anh xanh lá 8ly tự nhiên",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2026-02-02",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC013",
+    "khachHangId": "KH003",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-06-05T00:43:26",
+    "loai": "email",
+    "noiDung": "Email giới thiệu bộ sưu tập mùa hè 2025, KH phản hồi quan tâm đến chuỗi ngọc trai biển",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC014",
+    "khachHangId": "KH003",
+    "nhanVienId": "NV003",
+    "thoiGian": "2024-12-15T07:12:39",
+    "loai": "goi-dien",
+    "noiDung": "Gọi điện chúc mừng sinh nhật KH, KH vui vẻ và hỏi thêm về bộ nhẫn vàng 18K mới về",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC015",
+    "khachHangId": "KH003",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-03-13T02:58:20",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chia sẻ video chăm sóc ngọc trai cao cấp, KH cảm ơn và hỏi thêm về bảo dưỡng định kỳ",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC016",
+    "khachHangId": "KH004",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-12-08T19:08:43",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt trình bày bộ sưu tập kim cương GIA mới, KH đặt cọc viên 1.2 carat D-VS1",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC017",
+    "khachHangId": "KH004",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-08-19T19:45:17",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc lịch bảo dưỡng trang sức định kỳ 6 tháng, KH xác nhận sẽ mang đến thứ Ba",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC018",
+    "khachHangId": "KH004",
+    "nhanVienId": "NV002",
+    "thoiGian": "2024-08-17T13:51:30",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự kiện giới thiệu bộ sưu tập, KH ấn tượng mẫu kiềng vàng độc đáo",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-09-09",
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC019",
+    "khachHangId": "KH004",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-12-06T06:59:20",
+    "loai": "goi-dien",
+    "noiDung": "Gọi điện chúc mừng sinh nhật KH, KH vui vẻ và hỏi thêm về bộ nhẫn vàng 18K mới về",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC020",
+    "khachHangId": "KH004",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-01-22T10:47:06",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt trình bày bộ sưu tập kim cương GIA mới, KH đặt cọc viên 1.2 carat D-VS1",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-02-21",
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC021",
+    "khachHangId": "KH005",
+    "nhanVienId": "NV006",
+    "thoiGian": "2025-12-23T03:09:19",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc ưu đãi sinh nhật 15% cho tháng này, KH muốn đặt trước bông tai ngọc trai Akoya",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC022",
+    "khachHangId": "KH005",
+    "nhanVienId": "NV008",
+    "thoiGian": "2026-02-23T11:29:38",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin báo chương trình ưu đãi VIP tháng 3/2026 giảm 20%, KH quan tâm dây chuyền vàng 24K",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC023",
+    "khachHangId": "KH005",
+    "nhanVienId": "NV005",
+    "thoiGian": "2026-01-07T17:08:44",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt tư vấn bộ trang sức cưới trọn gói, KH dự kiến tổ chức đám cưới tháng 9/2026",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC024",
+    "khachHangId": "KH005",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-03-07T02:54:59",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc sinh nhật kèm voucher 1 triệu, KH cảm ơn và hứa ghé thăm vào cuối tuần",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC025",
+    "khachHangId": "KH005",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-03-02T21:44:05",
+    "loai": "goi-dien",
+    "noiDung": "Gọi chúc mừng kỷ niệm ngày cưới, KH muốn đặt thêm nhẫn đôi bạc 925 làm quà kỷ niệm",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC026",
+    "khachHangId": "KH006",
+    "nhanVienId": "NV006",
+    "thoiGian": "2024-12-30T14:33:15",
+    "loai": "goi-dien",
+    "noiDung": "Gọi xác nhận đơn hàng chuỗi kim cương sẽ giao đúng ngày kỷ niệm theo yêu cầu, KH rất hài lòng",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-01-10",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care"
+    ]
+  },
+  {
+    "id": "GC027",
+    "khachHangId": "KH006",
+    "nhanVienId": "NV003",
+    "thoiGian": "2024-05-05T12:09:10",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc sinh nhật kèm voucher 1 triệu, KH cảm ơn và hứa ghé thăm vào cuối tuần",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC028",
+    "khachHangId": "KH006",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-08-18T08:35:26",
+    "loai": "gap-mat",
+    "noiDung": "Gặp trực tiếp tại cửa hàng, KH xem và đặt mua bộ chuỗi trầm hương 108 hạt cao cấp",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC029",
+    "khachHangId": "KH006",
+    "nhanVienId": "NV006",
+    "thoiGian": "2025-10-06T19:23:46",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin nhắc lịch bảo dưỡng nhẫn vàng định kỳ, KH xác nhận sẽ đến vào thứ Sáu tuần này",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC030",
+    "khachHangId": "KH006",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-10-08T05:11:13",
+    "loai": "email",
+    "noiDung": "Email cảm ơn sau mua hàng, tặng thẻ thành viên VIP Gold và ưu đãi đặc biệt năm tiếp theo",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC031",
+    "khachHangId": "KH007",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-08-28T08:44:52",
+    "loai": "email",
+    "noiDung": "Email cảm ơn sau mua hàng, tặng thẻ thành viên VIP Gold và ưu đãi đặc biệt năm tiếp theo",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-09-24",
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "hoi-tham",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC032",
+    "khachHangId": "KH007",
+    "nhanVienId": "NV006",
+    "thoiGian": "2026-01-11T07:05:36",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tư vấn đá phong thủy hợp tuổi Giáp Tý, KH chọn vòng thạch anh xanh lá 8ly tự nhiên",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC033",
+    "khachHangId": "KH007",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-08-29T03:45:21",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin nhắc lịch bảo dưỡng nhẫn vàng định kỳ, KH xác nhận sẽ đến vào thứ Sáu tuần này",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC034",
+    "khachHangId": "KH007",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-12-07T04:37:53",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo kim cương GIA 1 carat mới về, KH hẹn chiều nay ghé xem trực tiếp tại cửa hàng",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC035",
+    "khachHangId": "KH007",
+    "nhanVienId": "NV006",
+    "thoiGian": "2024-02-15T10:07:25",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin giới thiệu bộ nhẫn kim cương mới GIA certified, KH muốn xem catalog chi tiết để cân nhắc",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC036",
+    "khachHangId": "KH008",
+    "nhanVienId": "NV003",
+    "thoiGian": "2024-09-13T17:18:48",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm trải nghiệm sau nhận vòng phỉ thúy type A, KH phản hồi rất tích cực và sẽ giới thiệu bạn bè",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-10-12",
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC037",
+    "khachHangId": "KH008",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-02-12T05:22:55",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau mua bộ trang sức phỉ thúy type A, KH hài lòng và giới thiệu thêm 1 người bạn",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-02-27",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "hoi-tham",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC038",
+    "khachHangId": "KH008",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-10-28T03:50:32",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc sinh nhật kèm voucher 1 triệu, KH cảm ơn và hứa ghé thăm vào cuối tuần",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC039",
+    "khachHangId": "KH008",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-03-19T10:44:49",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo bộ sưu tập mới mùa Tết Ất Tỵ, KH đặt giữ bộ nhẫn vàng hoa mai cao cấp",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC040",
+    "khachHangId": "KH008",
+    "nhanVienId": "NV006",
+    "thoiGian": "2024-11-25T03:16:02",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tư vấn đá phong thủy hợp tuổi Giáp Tý, KH chọn vòng thạch anh xanh lá 8ly tự nhiên",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC041",
+    "khachHangId": "KH009",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-08-12T06:50:59",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo bộ sưu tập mới mùa Tết Ất Tỵ, KH đặt giữ bộ nhẫn vàng hoa mai cao cấp",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC042",
+    "khachHangId": "KH009",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-05-07T13:41:08",
+    "loai": "goi-dien",
+    "noiDung": "Gọi xác nhận đơn hàng chuỗi kim cương sẽ giao đúng ngày kỷ niệm theo yêu cầu, KH rất hài lòng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC043",
+    "khachHangId": "KH009",
+    "nhanVienId": "NV002",
+    "thoiGian": "2024-03-22T05:53:31",
+    "loai": "goi-dien",
+    "noiDung": "Gọi điện chúc mừng sinh nhật KH, KH vui vẻ và hỏi thêm về bộ nhẫn vàng 18K mới về",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-04-05",
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC044",
+    "khachHangId": "KH009",
+    "nhanVienId": "NV004",
+    "thoiGian": "2024-02-18T12:52:55",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo gửi ảnh bộ sưu tập Tết Ất Tỵ, KH thích mẫu nhẫn vàng hoa mai 5 cánh độc quyền",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC045",
+    "khachHangId": "KH009",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-08-25T01:13:32",
+    "loai": "goi-dien",
+    "noiDung": "Gọi điện chúc mừng sinh nhật KH, KH vui vẻ và hỏi thêm về bộ nhẫn vàng 18K mới về",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-09-04",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC046",
+    "khachHangId": "KH010",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-12-04T22:18:25",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo hỏi thăm sau mua trang sức cưới trọn bộ, KH phản hồi cả gia đình đều thích",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC047",
+    "khachHangId": "KH010",
+    "nhanVienId": "NV002",
+    "thoiGian": "2024-09-17T23:37:57",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin báo chương trình ưu đãi VIP tháng 3/2026 giảm 20%, KH quan tâm dây chuyền vàng 24K",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "vip-care",
+      "hoi-tham",
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC048",
+    "khachHangId": "KH010",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-04-28T12:22:17",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt trình bày bộ sưu tập kim cương GIA mới, KH đặt cọc viên 1.2 carat D-VS1",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC049",
+    "khachHangId": "KH010",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-08-06T08:27:27",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chia sẻ video chăm sóc ngọc trai cao cấp, KH cảm ơn và hỏi thêm về bảo dưỡng định kỳ",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "vip-care",
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC050",
+    "khachHangId": "KH010",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-01-12T14:04:52",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự kiện giới thiệu bộ sưu tập, KH ấn tượng mẫu kiềng vàng độc đáo",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-01-18",
+    "mucUuTien": "CAO",
+    "tags": [
+      "vip-care",
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC051",
+    "khachHangId": "KH011",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-03-05T03:10:05",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin hỏi thăm trải nghiệm sau mua vòng tay, KH hài lòng và hỏi thêm mẫu nhẫn cho ba",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC052",
+    "khachHangId": "KH011",
+    "nhanVienId": "NV006",
+    "thoiGian": "2024-04-17T10:53:36",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo báo có hàng mới: vòng ngọc bích grade A, KH hẹn cuối tuần ghé xem trực tiếp",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-05-06",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC053",
+    "khachHangId": "KH011",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-10-14T20:55:29",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC054",
+    "khachHangId": "KH012",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-07-16T23:20:55",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau mua bông tai ngọc trai, KH phản hồi tốt và sẽ giới thiệu bạn cùng cơ quan",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC055",
+    "khachHangId": "KH012",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-08-25T23:55:24",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-09-10",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC056",
+    "khachHangId": "KH012",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-12-23T11:45:01",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin gửi catalog sản phẩm mới tháng 2, KH quan tâm bộ nhẫn đôi bạc 925 khắc tên",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC057",
+    "khachHangId": "KH013",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-01-16T16:43:23",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu chương trình trả góp 0% lãi suất 6 tháng, KH quan tâm mua nhẫn vàng 18K",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC058",
+    "khachHangId": "KH013",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-01-14T03:53:16",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC059",
+    "khachHangId": "KH013",
+    "nhanVienId": "NV003",
+    "thoiGian": "2024-02-14T22:00:48",
+    "loai": "email",
+    "noiDung": "Email xác nhận đơn hàng online thành công, hướng dẫn theo dõi vận chuyển qua app, KH cảm ơn",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-03-03",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC060",
+    "khachHangId": "KH014",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-11-25T20:24:04",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC061",
+    "khachHangId": "KH014",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-03-10T18:25:26",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC062",
+    "khachHangId": "KH014",
+    "nhanVienId": "NV004",
+    "thoiGian": "2024-10-24T03:05:59",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau mua bông tai ngọc trai, KH phản hồi tốt và sẽ giới thiệu bạn cùng cơ quan",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC063",
+    "khachHangId": "KH015",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-09-23T16:44:19",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo gửi ảnh mẫu quà tặng dịp 20/10, KH chọn bông tai mặt đá topaz vàng",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-10-11",
+    "mucUuTien": "CAO",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC064",
+    "khachHangId": "KH015",
+    "nhanVienId": "NV001",
+    "thoiGian": "2026-02-01T19:08:44",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC065",
+    "khachHangId": "KH015",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-04-02T09:53:51",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin gửi catalog sản phẩm mới tháng 2, KH quan tâm bộ nhẫn đôi bạc 925 khắc tên",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-04-12",
+    "mucUuTien": "CAO",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC066",
+    "khachHangId": "KH016",
+    "nhanVienId": "NV006",
+    "thoiGian": "2025-07-27T14:04:46",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin gửi catalog sản phẩm mới tháng 2, KH quan tâm bộ nhẫn đôi bạc 925 khắc tên",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-08-14",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC067",
+    "khachHangId": "KH016",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-05-29T04:47:36",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC068",
+    "khachHangId": "KH016",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-04-21T15:44:01",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC069",
+    "khachHangId": "KH017",
+    "nhanVienId": "NV002",
+    "thoiGian": "2024-10-26T12:03:46",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC070",
+    "khachHangId": "KH017",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-10-24T21:09:54",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin nhắc lịch hẹn bảo dưỡng thứ Sáu tuần này, KH xác nhận sẽ đến đúng giờ hẹn",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC071",
+    "khachHangId": "KH017",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-03-15T22:57:22",
+    "loai": "email",
+    "noiDung": "Email giới thiệu chính sách bảo hành mới 2 năm áp dụng từ 1/2026, KH hỏi thêm về điều kiện",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC072",
+    "khachHangId": "KH018",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-12-19T17:11:13",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-01-02",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC073",
+    "khachHangId": "KH018",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-07-15T23:21:17",
+    "loai": "email",
+    "noiDung": "Email gửi catalog bộ sưu tập mùa hè 2025, KH trả lời quan tâm đến vòng tay ngọc biển",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC074",
+    "khachHangId": "KH018",
+    "nhanVienId": "NV003",
+    "thoiGian": "2025-03-30T03:38:36",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tư vấn về chuỗi ngọc trai tự nhiên, KH hỏi về chứng nhận và cách phân biệt thật giả",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC075",
+    "khachHangId": "KH019",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-06-08T16:44:40",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo gửi ảnh mẫu quà tặng dịp 20/10, KH chọn bông tai mặt đá topaz vàng",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-07-08",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC076",
+    "khachHangId": "KH019",
+    "nhanVienId": "NV006",
+    "thoiGian": "2026-01-13T23:45:33",
+    "loai": "gap-mat",
+    "noiDung": "Gặp gỡ tại hội chợ trang sức, giới thiệu bộ sưu tập mới và để lại namecard liên hệ",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC077",
+    "khachHangId": "KH019",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-03-21T03:27:46",
+    "loai": "email",
+    "noiDung": "Email gửi catalog bộ sưu tập mùa hè 2025, KH trả lời quan tâm đến vòng tay ngọc biển",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC078",
+    "khachHangId": "KH020",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-04-11T20:10:47",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo báo có hàng mới: vòng ngọc bích grade A, KH hẹn cuối tuần ghé xem trực tiếp",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC079",
+    "khachHangId": "KH020",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-03-24T14:41:28",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-03-31",
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC080",
+    "khachHangId": "KH020",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-01-20T21:13:46",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-01-26",
+    "mucUuTien": "THAP",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC081",
+    "khachHangId": "KH021",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-12-16T22:13:34",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu chương trình trả góp 0% lãi suất 6 tháng, KH quan tâm mua nhẫn vàng 18K",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC082",
+    "khachHangId": "KH021",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-11-19T01:50:07",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC083",
+    "khachHangId": "KH021",
+    "nhanVienId": "NV002",
+    "thoiGian": "2024-04-03T21:32:54",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC084",
+    "khachHangId": "KH022",
+    "nhanVienId": "NV002",
+    "thoiGian": "2024-11-24T03:35:22",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC085",
+    "khachHangId": "KH022",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-01-07T22:49:19",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC086",
+    "khachHangId": "KH022",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-01-05T11:45:29",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC087",
+    "khachHangId": "KH023",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-03-28T18:56:00",
+    "loai": "gap-mat",
+    "noiDung": "Gặp gỡ tại hội chợ trang sức, giới thiệu bộ sưu tập mới và để lại namecard liên hệ",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC088",
+    "khachHangId": "KH023",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-03-15T12:30:17",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-04-09",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC089",
+    "khachHangId": "KH023",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-02-15T07:18:40",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu chương trình trả góp 0% lãi suất 6 tháng, KH quan tâm mua nhẫn vàng 18K",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC090",
+    "khachHangId": "KH024",
+    "nhanVienId": "NV004",
+    "thoiGian": "2024-06-27T15:10:14",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC091",
+    "khachHangId": "KH024",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-02-16T23:29:46",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC092",
+    "khachHangId": "KH024",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-09-15T02:02:59",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-10-13",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC093",
+    "khachHangId": "KH025",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-07-12T12:14:25",
+    "loai": "email",
+    "noiDung": "Email giới thiệu chính sách bảo hành mới 2 năm áp dụng từ 1/2026, KH hỏi thêm về điều kiện",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-07-29",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC094",
+    "khachHangId": "KH025",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-09-17T14:36:18",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC095",
+    "khachHangId": "KH025",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-05-05T07:05:22",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC096",
+    "khachHangId": "KH026",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-05-16T01:01:10",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chia sẻ video hướng dẫn chăm sóc vòng ngọc trai đúng cách, KH cảm ơn và hỏi thêm",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-06-07",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC097",
+    "khachHangId": "KH026",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-12-21T22:55:14",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC098",
+    "khachHangId": "KH026",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-03-03T19:56:43",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC099",
+    "khachHangId": "KH027",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-03-08T10:25:43",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC100",
+    "khachHangId": "KH027",
+    "nhanVienId": "NV006",
+    "thoiGian": "2024-05-22T01:45:48",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC101",
+    "khachHangId": "KH027",
+    "nhanVienId": "NV002",
+    "thoiGian": "2025-06-02T02:38:15",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC102",
+    "khachHangId": "KH028",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-05-27T15:58:18",
+    "loai": "gap-mat",
+    "noiDung": "Gặp gỡ tại hội chợ trang sức, giới thiệu bộ sưu tập mới và để lại namecard liên hệ",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-06-12",
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC103",
+    "khachHangId": "KH028",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-09-14T09:56:31",
+    "loai": "email",
+    "noiDung": "Email xác nhận đơn hàng online thành công, hướng dẫn theo dõi vận chuyển qua app, KH cảm ơn",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-10-13",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC104",
+    "khachHangId": "KH028",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-05-17T03:06:25",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin hỏi thăm trải nghiệm sau mua vòng tay, KH hài lòng và hỏi thêm mẫu nhẫn cho ba",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC105",
+    "khachHangId": "KH029",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-06-29T09:52:13",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau mua bông tai ngọc trai, KH phản hồi tốt và sẽ giới thiệu bạn cùng cơ quan",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC106",
+    "khachHangId": "KH029",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-12-18T23:43:35",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo báo có hàng mới: vòng ngọc bích grade A, KH hẹn cuối tuần ghé xem trực tiếp",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC107",
+    "khachHangId": "KH029",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-07-16T08:06:43",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC108",
+    "khachHangId": "KH030",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-03-21T12:13:35",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC109",
+    "khachHangId": "KH030",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-03-23T18:30:17",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC110",
+    "khachHangId": "KH030",
+    "nhanVienId": "NV004",
+    "thoiGian": "2024-02-15T04:19:50",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo báo có hàng mới: vòng ngọc bích grade A, KH hẹn cuối tuần ghé xem trực tiếp",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC111",
+    "khachHangId": "KH031",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-04-28T01:36:17",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc lịch bảo dưỡng 6 tháng cho vòng ngọc biển, KH xác nhận sẽ đến thứ 3 tuần sau",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC112",
+    "khachHangId": "KH031",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-09-26T02:59:43",
+    "loai": "email",
+    "noiDung": "Email gửi catalog bộ sưu tập mùa hè 2025, KH trả lời quan tâm đến vòng tay ngọc biển",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC113",
+    "khachHangId": "KH031",
+    "nhanVienId": "NV003",
+    "thoiGian": "2025-12-18T04:01:27",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu chương trình trả góp 0% lãi suất 6 tháng, KH quan tâm mua nhẫn vàng 18K",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC114",
+    "khachHangId": "KH032",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-03-29T17:23:15",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tư vấn về chuỗi ngọc trai tự nhiên, KH hỏi về chứng nhận và cách phân biệt thật giả",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC115",
+    "khachHangId": "KH032",
+    "nhanVienId": "NV004",
+    "thoiGian": "2026-01-19T20:53:16",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC116",
+    "khachHangId": "KH032",
+    "nhanVienId": "NV004",
+    "thoiGian": "2024-08-13T00:38:36",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo báo có hàng mới: vòng ngọc bích grade A, KH hẹn cuối tuần ghé xem trực tiếp",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC117",
+    "khachHangId": "KH033",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-04-18T18:42:30",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC118",
+    "khachHangId": "KH033",
+    "nhanVienId": "NV001",
+    "thoiGian": "2026-02-28T01:49:57",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin nhắc lịch hẹn bảo dưỡng thứ Sáu tuần này, KH xác nhận sẽ đến đúng giờ hẹn",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC119",
+    "khachHangId": "KH033",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-04-09T02:58:07",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC120",
+    "khachHangId": "KH034",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-11-25T00:29:36",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin hỏi thăm trải nghiệm sau mua vòng tay, KH hài lòng và hỏi thêm mẫu nhẫn cho ba",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC121",
+    "khachHangId": "KH034",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-05-31T18:15:35",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu chương trình trả góp 0% lãi suất 6 tháng, KH quan tâm mua nhẫn vàng 18K",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC122",
+    "khachHangId": "KH034",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-05-15T04:43:44",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin gửi catalog sản phẩm mới tháng 2, KH quan tâm bộ nhẫn đôi bạc 925 khắc tên",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC123",
+    "khachHangId": "KH035",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-12-29T03:50:20",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu chương trình trả góp 0% lãi suất 6 tháng, KH quan tâm mua nhẫn vàng 18K",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC124",
+    "khachHangId": "KH035",
+    "nhanVienId": "NV007",
+    "thoiGian": "2026-01-05T01:49:57",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tư vấn về chuỗi ngọc trai tự nhiên, KH hỏi về chứng nhận và cách phân biệt thật giả",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC125",
+    "khachHangId": "KH035",
+    "nhanVienId": "NV003",
+    "thoiGian": "2024-08-24T14:53:50",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc lịch bảo dưỡng 6 tháng cho vòng ngọc biển, KH xác nhận sẽ đến thứ 3 tuần sau",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-09-11",
+    "mucUuTien": "CAO",
+    "tags": [
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC126",
+    "khachHangId": "KH036",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-05-31T01:39:34",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo hàng mới: vòng ngọc bích grade A vừa về, KH hứa cuối tuần ghé xem",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC127",
+    "khachHangId": "KH036",
+    "nhanVienId": "NV003",
+    "thoiGian": "2025-12-11T03:30:48",
+    "loai": "goi-dien",
+    "noiDung": "Gọi nhắc sinh nhật sắp đến, báo chương trình ưu đãi 10% cho tháng sinh nhật, KH rất vui",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-12-14",
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC128",
+    "khachHangId": "KH036",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-08-28T03:00:12",
+    "loai": "email",
+    "noiDung": "Email giới thiệu chính sách bảo hành mới 2 năm áp dụng từ 1/2026, KH hỏi thêm về điều kiện",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC129",
+    "khachHangId": "KH037",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-06-10T06:28:39",
+    "loai": "email",
+    "noiDung": "Email giới thiệu chính sách bảo hành mới 2 năm áp dụng từ 1/2026, KH hỏi thêm về điều kiện",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-07-02",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC130",
+    "khachHangId": "KH037",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-05-05T02:22:19",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin hỏi thăm trải nghiệm sau mua vòng tay, KH hài lòng và hỏi thêm mẫu nhẫn cho ba",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC131",
+    "khachHangId": "KH037",
+    "nhanVienId": "NV001",
+    "thoiGian": "2026-01-28T08:00:02",
+    "loai": "email",
+    "noiDung": "Email giới thiệu chính sách bảo hành mới 2 năm áp dụng từ 1/2026, KH hỏi thêm về điều kiện",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC132",
+    "khachHangId": "KH038",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-04-16T14:54:37",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo hàng mới: vòng ngọc bích grade A vừa về, KH hứa cuối tuần ghé xem",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-04-26",
+    "mucUuTien": "THAP",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC133",
+    "khachHangId": "KH038",
+    "nhanVienId": "NV002",
+    "thoiGian": "2024-05-20T17:35:08",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-06-05",
+    "mucUuTien": "CAO",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC134",
+    "khachHangId": "KH038",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-09-15T18:31:43",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin chúc mừng sinh nhật, gửi ảnh 3 mẫu nhẫn vàng phù hợp sở thích, KH thích một mẫu",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC135",
+    "khachHangId": "KH039",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-03-12T18:40:03",
+    "loai": "email",
+    "noiDung": "Email xác nhận đơn hàng online thành công, hướng dẫn theo dõi vận chuyển qua app, KH cảm ơn",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC136",
+    "khachHangId": "KH039",
+    "nhanVienId": "NV003",
+    "thoiGian": "2025-07-11T04:28:55",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo hàng mới: vòng ngọc bích grade A vừa về, KH hứa cuối tuần ghé xem",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-07-25",
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC137",
+    "khachHangId": "KH039",
+    "nhanVienId": "NV003",
+    "thoiGian": "2025-10-02T10:24:09",
+    "loai": "goi-dien",
+    "noiDung": "Gọi hỏi thăm sau sự cố dây chuyền bị đứt, xác nhận đã sửa xong miễn phí và mời lấy hàng",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC138",
+    "khachHangId": "KH040",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-09-29T07:03:31",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo báo có hàng mới: vòng ngọc bích grade A, KH hẹn cuối tuần ghé xem trực tiếp",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC139",
+    "khachHangId": "KH040",
+    "nhanVienId": "NV003",
+    "thoiGian": "2026-02-12T10:22:47",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt xử lý khiếu nại dây chuyền bị phai màu sau 2 tháng, hứa đổi mới trong 3 ngày",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC140",
+    "khachHangId": "KH040",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-12-17T16:54:53",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu chương trình trả góp 0% lãi suất 6 tháng, KH quan tâm mua nhẫn vàng 18K",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC141",
+    "khachHangId": "KH041",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-01-31T23:16:10",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin giới thiệu ưu đãi dành cho khách hàng mới, KH cảm ơn và hứa sẽ ghé xem",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC142",
+    "khachHangId": "KH042",
+    "nhanVienId": "NV003",
+    "thoiGian": "2025-03-23T03:41:08",
+    "loai": "email",
+    "noiDung": "Email chào hàng tự động gửi sau đăng ký website, KH click xem catalog nhưng chưa liên hệ lại",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC143",
+    "khachHangId": "KH043",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-11-17T12:52:47",
+    "loai": "goi-dien",
+    "noiDung": "Gọi tư vấn quà cưới cho bạn bè, ngân sách 2 triệu, đề xuất vòng tay bạc khắc tên đôi",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC144",
+    "khachHangId": "KH044",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-10-21T11:23:01",
+    "loai": "email",
+    "noiDung": "Email giới thiệu chương trình thành viên mới ưu đãi, KH đăng ký nhưng chưa mua hàng lần nào",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC145",
+    "khachHangId": "KH045",
+    "nhanVienId": "NV007",
+    "thoiGian": "2025-04-14T15:54:44",
+    "loai": "gap-mat",
+    "noiDung": "Gặp tại sự kiện triển lãm trang sức, tư vấn cơ bản về vàng và để lại số điện thoại liên hệ",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC146",
+    "khachHangId": "KH046",
+    "nhanVienId": "NV006",
+    "thoiGian": "2024-06-15T00:19:19",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu bộ sưu tập quà tặng Noel 2025, KH hỏi thêm về giá cặp nhẫn đôi bạc",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-06-25",
+    "mucUuTien": "THAP",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC147",
+    "khachHangId": "KH047",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-04-04T22:55:19",
+    "loai": "goi-dien",
+    "noiDung": "Gọi điện giới thiệu bản thân và cửa hàng, KH lịch sự nhưng chưa quan tâm ngay lúc này",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC148",
+    "khachHangId": "KH048",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-09-07T04:42:27",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu bộ sưu tập quà tặng Noel 2025, KH hỏi thêm về giá cặp nhẫn đôi bạc",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "khieu-nai"
+    ]
+  },
+  {
+    "id": "GC149",
+    "khachHangId": "KH049",
+    "nhanVienId": "NV008",
+    "thoiGian": "2024-03-17T12:30:07",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo chương trình khách hàng mới giảm 10%, KH quan tâm mẫu nhẫn bạc đơn giản",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2024-04-08",
+    "mucUuTien": "CAO",
+    "tags": [
+      "sinh-nhat",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC150",
+    "khachHangId": "KH050",
+    "nhanVienId": "NV006",
+    "thoiGian": "2024-12-23T19:26:07",
+    "loai": "goi-dien",
+    "noiDung": "Gọi tư vấn bộ nhẫn vàng 10K đơn giản, KH hỏi thêm về giá và hứa sẽ ghé xem thử",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC151",
+    "khachHangId": "KH051",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-10-22T16:38:03",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin gửi bảng giá nhẫn vàng 18K các mẫu hot, KH hỏi thêm về chính sách đổi trả",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "khieu-nai",
+      "doi-tra"
+    ]
+  },
+  {
+    "id": "GC152",
+    "khachHangId": "KH052",
+    "nhanVienId": "NV001",
+    "thoiGian": "2024-05-31T06:32:01",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo chương trình khách hàng mới giảm 10%, KH quan tâm mẫu nhẫn bạc đơn giản",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "upsell",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC153",
+    "khachHangId": "KH053",
+    "nhanVienId": "NV006",
+    "thoiGian": "2025-11-16T03:04:47",
+    "loai": "gap-mat",
+    "noiDung": "Gặp mặt theo giới thiệu của bạn bè, KH hỏi về nhẫn đính hôn kim cương nhỏ giá tầm trung",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC154",
+    "khachHangId": "KH054",
+    "nhanVienId": "NV005",
+    "thoiGian": "2024-07-23T11:23:14",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo chương trình khách hàng mới giảm 10%, KH quan tâm mẫu nhẫn bạc đơn giản",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC155",
+    "khachHangId": "KH055",
+    "nhanVienId": "NV004",
+    "thoiGian": "2025-10-07T19:04:41",
+    "loai": "goi-dien",
+    "noiDung": "Gọi tư vấn bộ nhẫn vàng 10K đơn giản, KH hỏi thêm về giá và hứa sẽ ghé xem thử",
+    "trangThai": "CHO_XU_LY",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "sinh-nhat"
+    ]
+  },
+  {
+    "id": "GC156",
+    "khachHangId": "KH056",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-07-22T16:09:26",
+    "loai": "goi-dien",
+    "noiDung": "Gọi tư vấn bộ nhẫn vàng 10K đơn giản, KH hỏi thêm về giá và hứa sẽ ghé xem thử",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "TRUNG_BINH",
+    "tags": [
+      "ky-niem",
+      "hoi-tham"
+    ]
+  },
+  {
+    "id": "GC157",
+    "khachHangId": "KH057",
+    "nhanVienId": "NV005",
+    "thoiGian": "2025-02-03T12:32:20",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu bộ sưu tập quà tặng Noel 2025, KH hỏi thêm về giá cặp nhẫn đôi bạc",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "THAP",
+    "tags": [
+      "sinh-nhat",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC158",
+    "khachHangId": "KH058",
+    "nhanVienId": "NV008",
+    "thoiGian": "2025-06-10T12:13:11",
+    "loai": "nhan-tin",
+    "noiDung": "Nhắn tin Zalo chào hàng bộ sưu tập mùa Thu Đông, KH xem qua nhưng chưa phản hồi thêm",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-07-08",
+    "mucUuTien": "THAP",
+    "tags": [
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC159",
+    "khachHangId": "KH059",
+    "nhanVienId": "NV007",
+    "thoiGian": "2024-08-06T23:48:06",
+    "loai": "goi-dien",
+    "noiDung": "Gọi giới thiệu bộ sưu tập quà tặng Noel 2025, KH hỏi thêm về giá cặp nhẫn đôi bạc",
+    "trangThai": "DA_LIEN_HE",
+    "ngayHen": null,
+    "mucUuTien": "CAO",
+    "tags": [
+      "ky-niem"
+    ]
+  },
+  {
+    "id": "GC160",
+    "khachHangId": "KH060",
+    "nhanVienId": "NV001",
+    "thoiGian": "2025-07-22T13:04:56",
+    "loai": "goi-dien",
+    "noiDung": "Gọi thông báo chương trình khách hàng mới giảm 10%, KH quan tâm mẫu nhẫn bạc đơn giản",
+    "trangThai": "DA_HEN",
+    "ngayHen": "2025-07-27",
+    "mucUuTien": "CAO",
+    "tags": [
+      "hoi-tham",
+      "upsell"
+    ]
+  },
+  {
+    "id": "GC161",
+    "khachHangId": "KH201",
+    "nhanVienId": "NV001",
+    "noiDung": "KH mới đăng ký qua giới thiệu. Ưa thích kim cương và vàng 24K, luôn yêu cầu gặp quản lý. Cần xếp lịch tư vấn VIP riêng.",
+    "trangThai": "CHO_XU_LY",
+    "thoiGian": "2020-04-01T09:00:00.000Z",
+    "ngayTao": "2020-04-01T09:00:00.000Z"
+  },
+  {
+    "id": "GC162",
+    "khachHangId": "KH201",
+    "nhanVienId": "NV001",
+    "noiDung": "Đã liên hệ sau đơn nhẫn kim cương DH0651. KH rất hài lòng với chất lượng và dịch vụ. Khách hứa sẽ giới thiệu thêm bạn bè.",
+    "trangThai": "DA_LIEN_HE",
+    "thoiGian": "2020-07-05T14:30:00.000Z",
+    "ngayTao": "2020-07-05T14:30:00.000Z"
+  },
+  {
+    "id": "GC163",
+    "khachHangId": "KH201",
+    "nhanVienId": "NV001",
+    "noiDung": "Sinh nhật KH ngày 15/05. Đã đặt lịch tư vấn bộ trang sức kỷ niệm. KH muốn xem nhẫn kim cương và vòng cổ mẫu mới.",
+    "trangThai": "DA_HEN",
+    "thoiGian": "2022-04-20T10:00:00.000Z",
+    "ngayTao": "2022-04-20T10:00:00.000Z",
+    "ngayHen": "2022-05-10"
+  },
+  {
+    "id": "GC164",
+    "khachHangId": "KH201",
+    "nhanVienId": "NV001",
+    "noiDung": "Follow-up sau bộ trang sức cưới DH0658. KH rất vui vì con gái đám cưới xong. Khách muốn xem thêm dây chuyền vàng 24K và nhẫn kim cương thiết kế đặc biệt.",
+    "trangThai": "DA_LIEN_HE",
+    "thoiGian": "2024-06-10T11:00:00.000Z",
+    "ngayTao": "2024-06-10T11:00:00.000Z"
+  },
+  {
+    "id": "GC165",
+    "khachHangId": "KH201",
+    "nhanVienId": "NV001",
+    "noiDung": "Gọi chúc Tết Nguyên Đán. KH hỏi về bộ sưu tập vàng 24K Năm Ngọ mới. Hẹn ghé store sau Tết xem hàng.",
+    "trangThai": "DA_LIEN_HE",
+    "thoiGian": "2025-01-15T09:30:00.000Z",
+    "ngayTao": "2025-01-15T09:30:00.000Z"
+  },
+  {
+    "id": "GC166",
+    "khachHangId": "KH201",
+    "nhanVienId": "NV001",
+    "noiDung": "Đã 36 ngày kể từ đơn cuối (31/12/2025). Cần liên hệ ưu đãi VIP đặc biệt — dự kiến có bộ sưu tập kim cương mới tháng 3. Ưu tiên cao.",
+    "trangThai": "CHO_XU_LY",
+    "thoiGian": "2026-02-05T08:00:00.000Z",
+    "ngayTao": "2026-02-05T08:00:00.000Z"
+  }
+]

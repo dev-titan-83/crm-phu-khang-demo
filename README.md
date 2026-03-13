@@ -1,73 +1,119 @@
-# React + TypeScript + Vite
+# CRM Chăm Sóc Khách Hàng
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Prototype](https://img.shields.io/badge/status-prototype-orange)
+![Vercel](https://img.shields.io/badge/deployed%20on-Vercel-black?logo=vercel)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 
-Currently, two official plugins are available:
+A customer relationship management (CRM) prototype for a Vietnamese jewelry & gemstone retail store. Built to demonstrate customer segmentation, care task prioritization, and multi-staff view switching — all powered by static mock data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> **[https://your-app.vercel.app](https://your-app.vercel.app)**
+>
+> *Replace with your deployed Vercel URL*
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Quick Demo (6 Steps)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. **Open the app** — you land on the **Tổng Quan** (Overview) dashboard as Manager
+2. **Explore segments** — click any stat card to jump to the filtered customer care list
+3. **Switch view mode** — click the **Quản Lý** button in the header center → select a staff member to see their personal workload
+4. **Browse customers** — navigate to **Khách Hàng**, search or filter by segment, then click any row to open a customer profile
+5. **Open a customer profile** — view purchase history, care history, and contact info across three tabs
+6. **Add a care note** — click **Thêm Ghi Chú Chăm Sóc** or **Đặt Lịch Theo Dõi** at the bottom of the profile page
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Key Features
+
+- **Customer Segmentation** — automatically classifies 200 customers into 6 groups: VIP, Thân Thiết, Tiềm Năng, Mua Một Lần, Không Hoạt Động, Đã Mất
+- **Care Task Engine** — generates prioritized follow-up tasks (High / Medium / Low) based on days since last purchase and customer segment
+- **View Mode Switcher** — instantly toggle between Manager view (all customers) and individual Staff view (their assigned customers) without any login
+- **Customer Profile** — full profile with purchase history (650 orders), care note history, contact details, and key metrics
+- **Add Care Notes** — log a contact attempt, set a follow-up appointment, or mark as pending — saved in-app state immediately
+- **Schedule Follow-up** — date picker modal that creates a `DA_HEN` care note with a future appointment date
+- **Advanced Filtering** — filter the care list by customer group, days inactive, priority level, and assigned staff
+- **Responsive Layout** — collapsible sidebar on mobile, sticky header, mobile-friendly modals
+
+---
+
+## Tech Stack
+
+| Layer | Technology | Version |
+|---|---|---|
+| Build Tool | Vite | ^7.x |
+| Framework | React | ^19.x |
+| Language | TypeScript | ~5.9 |
+| CSS | Tailwind CSS | ^4.x |
+| UI Components | shadcn/ui + Radix UI | latest |
+| Icons | lucide-react | ^0.577 |
+| Routing | React Router | ^7.x |
+| State Management | Zustand | ^5.x |
+| Data | Static JSON files | — |
+
+---
+
+## Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/your-org/crm-cham-soc-khach-hang.git
+cd crm-cham-soc-khach-hang
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Project Structure
+
 ```
+src/
+├── components/
+│   ├── layout/          # AppLayout, Header, ThanhBen (Sidebar)
+│   ├── modal/           # ModalThemGhiChu, ModalDatLich
+│   ├── view-mode/       # ViewModeSwitcher
+│   └── ui/              # shadcn base components (Button, Dialog, DropdownMenu)
+├── data/                # Static JSON loader + type adapters
+├── hooks/               # useDuLieuTheoCheDo
+├── pages/
+│   ├── TongQuan/        # Overview dashboard (Manager & Staff views)
+│   ├── KhachHang/       # Customer list with search & filters
+│   ├── DanhSachChamSoc/ # Care task list
+│   └── HoSoKhachHang/   # Customer profile with tabs
+├── store/               # Zustand stores (cheDoxem, ghiChu, loc)
+├── types/               # TypeScript interfaces
+└── utils/               # phanLoai, uuTien, dinhDang, nhiemVuChamSoc
+```
+
+---
+
+## Mock Data
+
+| File | Records | Description |
+|---|---|---|
+| `khachHang.json` | 200 | Customers across 6 segments |
+| `donHang.json` | 650 | Purchase orders (2020–2026) |
+| `ghiChuChamSoc.json` | 160 | Care interaction history |
+| `nhanVien.json` | 8 | Staff members |
+
+---
+
+> **Note — Prototype Only**
+>
+> This is a front-end prototype with simulated data. There is no backend, no database, and no authentication. All state lives in memory and resets on page refresh. It is intended for demonstration and UX validation purposes only.
+
+---
+
+*Color palette: Emerald `#1A5C45` + Gold `#B8860B` — Vietnamese Jewelry & Gemstone industry*
